@@ -41,3 +41,8 @@ Thumbs.db
 /maps/
 # Runtime graph checkpoint history (the default sits alongside maps/).
 slam-checkpoints/
+
+# Only publish Markdown handoffs in the root log directory.
+!/log/
+/log/*
+!/log/*.md

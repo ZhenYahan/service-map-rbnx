@@ -2,6 +2,10 @@
 
 [中文说明](README.zh-CN.md)
 
+> **RTAB-Map lab** · [Status](STATUS.md) · [Session logs](log/README.md) · [Nine-run comparison](doc/sop/rtabmap.md) · [Data and handoff](doc/README.md)
+>
+> This fork keeps the profiler and experimental evidence together on `lab-sync`. In nine offline runs, neither tested memory limit reduced late-stage iteration time. Live integration with this fork is still pending.
+
 Build maps and localize a robot with **RTAB-Map** or **slam_toolbox**. The
 service discovers sensors through Atlas and exposes stable
 `robonix/service/map/*` capabilities to Navigation, Scene and other clients.

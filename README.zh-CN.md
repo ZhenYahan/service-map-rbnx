@@ -2,6 +2,10 @@
 
 [English](README.md)
 
+> **第四题 · RTAB-Map 性能分析**　[当前进度](STATUS.md) · [工作日志](log/README.md) · [实验报告](doc/sop/rtabmap.md) · [数据与交接](doc/README.md)
+>
+> 本分支保留了性能分析脚本和九轮离线实验记录。将工作记忆阈值设为 150 或 300 个节点后，末段迭代耗时均上升。尚未验证 Robonix 从本 fork 加载建图服务的效果。
+
 使用 **RTAB-Map** 或 **slam_toolbox** 建图、保存地图并为机器人提供定位。
 服务通过 Atlas 发现传感器，向导航、Scene 等消费者提供统一的
 `robonix/service/map/*` 能力。
